@@ -1,0 +1,5 @@
+node_modules/
+*.log
+bot-state*.json
+bot-heartbeat*.txt
+.env

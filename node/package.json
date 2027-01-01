@@ -1,0 +1,13 @@
+{
+  "name": "steady-options-momentum",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Directional momentum options bot for the make.fun predicted-options-all-week-01 race",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "start": "node bot.mjs",
+    "bind": "node bind.mjs",
+    "test": "node ../tests/test.mjs"
+  }
+}
